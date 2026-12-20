@@ -1,125 +1,31 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bolt Pop — Suporte</title>
-<meta name="description" content="Bolt Pop: quebra-cabeça 3D de parafusos para Apple TV, iPhone, iPad e Mac. Como jogar, ferramentas, moedas, perguntas e contato.">
-<meta property="og:title" content="Bolt Pop — desmonte brinquedos, parafuso por parafuso">
-<meta property="og:description" content="Gire o brinquedo, tire cada parafuso na caixa da cor certa e use a reserva com esperteza. Centenas de brinquedos em camadas.">
-<meta property="og:image" content="https://alycwb.github.io/boltpop-site/img/shot-wide.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://alycwb.github.io/boltpop-site/">
+<title>Bolt Pop — Support</title>
+<script>
+(function () {
+  var L = ['en', 'pt'], pick = 'en';
+  try { var s = localStorage.getItem('boltpop.lang'); if (L.indexOf(s) >= 0) pick = s; else s = null; } catch (e) { s = null; }
+  if (!s) {
+    var a = navigator.languages || [navigator.language || 'en'];
+    for (var i = 0; i < a.length; i++) {
+      var c = String(a[i] || '').toLowerCase().split('-')[0];
+      if (L.indexOf(c) >= 0) { pick = c; break; }
+    }
+  }
+  location.replace(pick + '/' + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=en/"></noscript>
 <link rel="alternate" hreflang="en" href="https://alycwb.github.io/boltpop-site/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://alycwb.github.io/boltpop-site/pt/">
 <link rel="alternate" hreflang="x-default" href="https://alycwb.github.io/boltpop-site/">
-<meta name="theme-color" content="#f3ecff">
 <link rel="icon" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
-  <div class="langbar"><a class="lang" href="en/" hreflang="en" lang="en">English</a></div>
-  <div class="hero-inner">
-    <img class="logo" src="img/logo.png" alt="Bolt Pop">
-    <p class="tag">Desmonte tudo, parafuso por parafuso!</p>
-    <p class="tag2">Quebra-cabeça 3D para Apple TV, iPhone, iPad e Mac</p>
-    <div class="btns">
-      <a class="btn" href="#how">Como jogar</a>
-      <a class="btn alt" href="#help">Ajuda e perguntas</a>
-      <a class="btn mint" href="#contact">Contato</a>
-    </div>
-  </div>
-</header>
-
-<main>
-<section class="wrap">
-  <div class="paper">
-    <div class="intro">
-      <img class="icon" src="img/icon.png" alt="">
-      <div>
-        <h2>Brinquedos de verdade, cheios de parafusos</h2>
-        <p class="sub">No Bolt Pop cada fase é um brinquedo em 3D (um robô, um foguete, uma casinha, um bicho) montado em camadas e preso por dezenas de parafusos coloridos. Gire o brinquedo, ache os parafusos livres e leve cada um para a caixa da sua cor. Quando não tiver caixa, ele espera nos furos de reserva. Peça por peça, o brinquedo inteiro se desmonta.</p>
-      </div>
-    </div>
-  </div>
-  <div class="grid" style="margin-top:24px">
-    <div class="card"><img src="img/obj-star.png" alt=""><h3>Começa fácil, fica esperto</h3><p>As primeiras fases são só tirar parafusos. Depois a reserva entra no jogo: escolher a ordem certa faz toda a diferença.</p></div>
-    <div class="card"><img src="img/obj-superhard.png" alt=""><h3>Fases difíceis e super difíceis</h3><p>A cada 5 fases vem uma difícil e a cada 10 uma super difícil, com mais parafusos, mais cores e menos espaço.</p></div>
-    <div class="card"><img src="img/obj-gift.png" alt=""><h3>Centenas de brinquedos</h3><p>Mais de 200 brinquedos diferentes para desmontar e guardar na coleção, com fases que não acabam.</p></div>
-    <div class="card"><img src="img/obj-coins_medium.png" alt=""><h3>Sem anúncios</h3><p>Todas as fases são grátis e o jogo não tem anúncios. Moedas compram ferramentas para as horas apertadas.</p></div>
-  </div>
-</section>
-
-<section class="wrap">
-  <div class="shots">
-    <img class="tall" src="img/shot-menu.jpg" alt="O brinquedo da fase no menu" loading="lazy">
-    <img class="tall" src="img/shot-play.jpg" alt="Um robô cheio de parafusos" loading="lazy">
-    <img class="tall" src="img/shot-win.jpg" alt="Fase completa, com as estrelas" loading="lazy">
-    <img class="wide" src="img/shot-wide.jpg" alt="Jogando com o celular deitado" loading="lazy">
-  </div>
-</section>
-
-<section class="wrap" id="how">
-  <h2>Como jogar</h2>
-  <ol class="steps">
-    <li><b>Gire o brinquedo.</b><br>No iPhone e no iPad, arraste o dedo (e faça pinça para aproximar). Na Apple TV, leve o cursor até a borda da tela ou clique nas bordas do controle. No Mac, arraste com o mouse ou use as setas.</li>
-    <li><b>Tire um parafuso livre.</b><br>Toque nele (ou clique). Parafuso coberto por outra peça não sai: tire primeiro o que está na frente.</li>
-    <li><b>Cada cor na sua caixa.</b><br>O parafuso vai sozinho para a caixa aberta da mesma cor. Cada caixa leva 3; cheia, ela sai e chega a próxima.</li>
-    <li><b>Use a reserva com cuidado.</b><br>Sem caixa da cor, o parafuso espera num furo de reserva e pula para a caixa quando ela chegar. Se os furos encherem e nenhum parafuso livre tiver caixa, a fase trava.</li>
-    <li><b>Desmonte tudo.</b><br>Tire todos os parafusos para completar a fase. Quanto menos furos de reserva você usar, mais estrelas ganha.</li>
-  </ol>
-  <h3>As ferramentas</h3>
-  <div class="tools">
-    <div><img src="img/obj-hole.png" alt=""><span><b>Furo extra</b>+1 furo de reserva até o fim da fase. Libera na fase 4.</span></div>
-    <div><img src="img/obj-drill.png" alt=""><span><b>Parafusadeira</b>Tira qualquer parafuso, mesmo coberto. Libera na fase 7.</span></div>
-    <div><img src="img/obj-magnet.png" alt=""><span><b>Ímã</b>Completa as caixas abertas de uma vez. Libera na fase 11.</span></div>
-  </div>
-  <p class="sub" style="margin-top:16px">Para usar, toque na ferramenta durante a fase. Ela custa moedas, que você ganha completando fases e no presente do dia, ou compra na loja.</p>
-</section>
-
-<section class="wrap" id="help">
-  <h2>Ajuda e perguntas</h2>
-  <p class="sub">O que mais perguntam sobre o Bolt Pop.</p>
-
-  <details open><summary>O jogo é grátis?</summary>
-    <p>Sim. Todas as fases são grátis e não há anúncios. Dentro do jogo dá para comprar pacotes de moedas e o Kit Inicial, opcionais, que ajudam nas fases mais difíceis.</p></details>
-
-  <details><summary>Travei numa fase. E agora?</summary>
-    <p>Quando os furos de reserva enchem, o jogo oferece mais um furo por moedas para você continuar dali. Você também pode recomeçar: a fase é sempre o mesmo quebra-cabeça, então dá para pensar numa ordem melhor. E as ferramentas ajudam nas horas apertadas.</p></details>
-
-  <details><summary>Como ganho moedas?</summary>
-    <p>Completando fases pela primeira vez (as difíceis e super difíceis pagam mais) e abrindo o jogo todo dia para pegar o presente do dia. Na loja (o botão da sacola) há pacotes de moedas.</p></details>
-
-  <details><summary>Como uso uma ferramenta?</summary>
-    <p>Durante a fase, toque nela na barra de baixo. Se você tiver uma guardada, ela é usada na hora; se não, o jogo mostra o preço em moedas e pergunta antes.</p></details>
-
-  <details><summary>Comprei e não recebi.</summary>
-    <p>Abra a loja e toque em <b>Restaurar compras</b>. O Kit Inicial volta para qualquer aparelho com a mesma Conta Apple. Se uma compra de moedas não aparecer, feche o jogo, abra de novo com internet e, se continuar, escreva para nós.</p></details>
-
-  <details><summary>Meu progresso é salvo?</summary>
-    <p>Sim, sozinho, a cada parafuso: se o jogo fechar no meio de uma fase, ela volta de onde parou. O progresso fica guardado no aparelho; as moedas ficam também no Keychain do aparelho, para não se perderem se você reinstalar o jogo.</p></details>
-
-  <details><summary>Como jogo na Apple TV?</summary>
-    <p>Deslize na superfície do controle para mover o cursor e clique para tirar o parafuso. Para girar, clique nas bordas do controle ou empurre o cursor contra a borda da tela. Play/Pause vira o brinquedo de costas e Voltar pausa. Controles de jogo também funcionam.</p></details>
-
-  <details><summary>Como bloqueio compras para uma criança?</summary>
-    <p>Use o Tempo de Uso do aparelho (Ajustes &gt; Tempo de Uso &gt; Restrições de Conteúdo e Privacidade &gt; Compras na iTunes e App Store) ou o Pedir para Comprar do Compartilhamento Familiar. Toda compra também é confirmada pela própria Apple.</p></details>
-
-  <details><summary>Algo não está funcionando.</summary>
-    <p>Feche o jogo e abra de novo. Se continuar, escreva para nós com o modelo do aparelho, a versão do sistema e o número da fase. Lemos todas as mensagens.</p></details>
-</section>
-
-<section class="wrap" id="contact">
-  <div class="paper contact">
-    <h2>Fale com a gente</h2>
-    <p>Dúvidas, ideias de brinquedos ou um problema que escapou? Vamos gostar de saber.</p>
-    <a class="mail" href="mailto:boltpop@alysoft.com.br?subject=Suporte%20Bolt%20Pop">boltpop@alysoft.com.br</a>
-  </div>
-</section>
-</main>
-
-<footer>
-  © 2026 Alysoft · Bolt Pop para Apple TV, iPhone, iPad e Mac · <a href="privacy.html">Política de Privacidade</a> · <a class="lang" href="en/" hreflang="en" lang="en">English</a>
-</footer>
+<p style="text-align:center;margin-top:30vh"><a href="en/">English</a> · <a href="pt/">Português</a></p>
 </body>
 </html>
